@@ -10,6 +10,8 @@ Click the link above. There’s nothing to install, no login, no key and no cost
 
 To run it on your own computer, download `index.html` and double-click it. It also works offline, apart from the links.
 
+**Fonts:** Luminovo’s fonts aren’t in the files, because I can’t share them. If you don’t have them installed, you’ll see Helvetica or Arial instead. Everything works the same.
+
 ## Try it
 
 - **The three deals:** click one under “Try an example”. The results are also saved in [three-deals.md](three-deals.md).
